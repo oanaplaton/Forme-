@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\grafica asistata\\labgrafasist\\laborator1graficaasistata\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{36BE34E4-86CD-4F00-9DE6-58EB73931DF8}|laborator1graficaasistata\\laborator1graficaasistata.vcxproj|D:\\grafica asistata\\labgrafasist\\laborator1graficaasistata\\laborator1graficaasistata\\Patrat.c||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{36BE34E4-86CD-4F00-9DE6-58EB73931DF8}|laborator1graficaasistata\\laborator1graficaasistata.vcxproj|solutionrelative:laborator1graficaasistata\\Patrat.c||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Patrat.c",
+              "DocumentMoniker": "D:\\grafica asistata\\labgrafasist\\laborator1graficaasistata\\laborator1graficaasistata\\Patrat.c",
+              "RelativeDocumentMoniker": "laborator1graficaasistata\\Patrat.c",
+              "ToolTip": "D:\\grafica asistata\\labgrafasist\\laborator1graficaasistata\\laborator1graficaasistata\\Patrat.c",
+              "RelativeToolTip": "laborator1graficaasistata\\Patrat.c",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAGQAAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000423|",
+              "WhenOpened": "2026-03-03T17:02:17.582Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

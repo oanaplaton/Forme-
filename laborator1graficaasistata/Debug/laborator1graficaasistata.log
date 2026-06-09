@@ -1,0 +1,6 @@
+﻿  Patrat.c
+D:\grafica asistata\labgrafasist\laborator1graficaasistata\laborator1graficaasistata\Patrat.c(60,16): warning C4305: 'initializing': truncation from 'double' to 'float'
+D:\grafica asistata\labgrafasist\laborator1graficaasistata\laborator1graficaasistata\Patrat.c(203,19): warning C4133: 'function': incompatible types - from 'char [40]' to 'LPCWSTR'
+D:\grafica asistata\labgrafasist\laborator1graficaasistata\laborator1graficaasistata\Patrat.c(209,49): warning C4113: 'void (__stdcall *)(void)' differs in parameter lists from 'AUXMOUSEPROC'
+D:\grafica asistata\labgrafasist\laborator1graficaasistata\laborator1graficaasistata\Patrat.c(210,50): warning C4113: 'void (__stdcall *)(void)' differs in parameter lists from 'AUXMOUSEPROC'
+  laborator1graficaasistata.vcxproj -> D:\grafica asistata\labgrafasist\laborator1graficaasistata\Debug\laborator1graficaasistata.exe
